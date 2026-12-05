@@ -36,7 +36,7 @@ description: testing purpose
  
 # A list of tags you want to associate with the collection for indexing/searching. A tag name has the same character
 # requirements as 'namespace' and 'name'
-tags: ['abc', '123']
+tags: ['abc', '123', 'dfdg']
  
 # Collections that this collection requires to be installed for it to be usable. The key of the dict is the
 # collection label 'namespace.name'. The value is a version range
